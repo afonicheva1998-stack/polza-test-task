@@ -1,0 +1,5 @@
+﻿test@gmail.com
+admin@yandex.ru
+user@example.com
+invalid@not-exist-12345.com
+bad-email-format
